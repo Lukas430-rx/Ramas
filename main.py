@@ -1,1 +1,7 @@
 print("Hello World!")
+print("Me gustan los carros")
+print("Me gustan los carros")
+print("Me gustan los carros")
+print("Me gustan los carros")
+print("Me gustan los carros")
+print("Me gusta el Mazda RX-7")
